@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"Get-Content ''C:\\\\Program Files\\\\Microsoft Dynamics 365 Business Central\\\\260\\\\Web Client\\\\WebPublish\\\\navsettings.json'' | Select-String ''\"\"Server\"\"|\"\"ServerInstance\"\"|ClientServicesPort|RequireSsl'' | Where-Object { $_ -notmatch ''//'' }\")"
+    ]
+  }
+}

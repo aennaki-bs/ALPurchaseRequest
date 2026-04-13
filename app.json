@@ -1,0 +1,43 @@
+{
+  "id": "97c020ef-9ece-4f32-a02d-261e768aa35f",
+  "name": "ALPurchaseRequest",
+  "publisher": "BS-Link",
+  "version": "26.0.0.0",
+  "brief": "Purchase Request management extension for Business Central.",
+  "description": "This extension adds Purchase Request functionality to Microsoft Dynamics 365 Business Central.",
+  "privacyStatement": "https://www.bs-link.com/privacy",
+  "EULA": "https://www.bs-link.com/eula",
+  "help": "https://www.bs-link.com/help",
+  "url": "https://www.bs-link.com",
+  "logo": "./logo/logo.png",
+  "contextSensitiveHelpUrl": "https://www.bs-link.com/help/",
+  "dependencies": [
+    {
+      "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+      "name": "Base Application",
+      "publisher": "Microsoft",
+      "version": "26.0.0.0"
+    },
+    {
+      "id": "b24508e3-8b76-485e-9e8e-ea5b7a0af0e4",
+      "name": "BC-BarCode",
+      "publisher": "BS-Link",
+      "version": "26.0.0.1"
+    }
+  ],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "target": "OnPrem",
+  "features": [
+    "TranslationFile"
+  ]
+}

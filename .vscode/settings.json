@@ -1,0 +1,8 @@
+{
+  "files.associations": {
+    "*.rdlc": "xml"
+  },
+  "[xml]": {
+    "editor.formatOnSave": false
+  }
+}
